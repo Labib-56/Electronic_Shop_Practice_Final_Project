@@ -91,5 +91,5 @@ A fully autonomous smart robot that navigates its environment and performs real-
 ## Project Info
 
 - **Student:** Labib Marwan Hoque (Roll: 2101064)
-- **Department:** Electrical & Electronic Engineering, RUET
+- **Department:** Electrical & Electronic Engineering, Rajshahi University of Engineering & Technology, Bangladesh
 - **Course:** EEE 3100 — Electronics Shop Practice
